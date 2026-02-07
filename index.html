@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> झाडाची माहिती</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== COMMON ===== */
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans Devanagari", sans-serif;
+      color: #1b5e20;
+      line-height: 1.75;
+      background: #ffffff;
+    }
+
+    /* ===== HEADER (SAME) ===== */
+    header {
+      background: linear-gradient(to right, #0d0d0d, #b30000);
+      color: #fff;
+      padding: 28px 40px;
+    }
+
+    .header-container {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .logo { text-align: center; }
+    .logo img { height: 120px; }
+
+    .udise {
+      margin-top: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .header-text { text-align: center; }
+
+    .header-text h1 {
+      font-size: 36px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .header-text h2 {
+      font-size: 24px;
+      margin: 8px 0;
+      font-weight: 600;
+    }
+
+    .email {
+      font-size: 16px;
+      text-align: right;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .header-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .email { text-align: center; }
+      .logo img { height: 95px; margin: auto; }
+    }
+
+    /* ===== BACKGROUND ===== */
+    .main-wrapper {
+      background:
+        linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+        url("bg1.png");
+      background-size: cover;
+      background-position: center;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 35px 22px;
+    }
+
+    /* ===== TREE CONTENT ===== */
+    .tree-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .tree-title h1 { font-size: 46px; }
+
+    .tree-title p {
+      font-size: 18px;
+      color: #33691e;
+    }
+
+    .tree-image {
+      width: 360px;
+      height: 300px;
+      margin: 28px auto;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #e8f5e9, #c8e6c9);
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .tree-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    section {
+      background: linear-gradient(to bottom right, #ffffff, #f1fff3);
+      padding: 32px;
+      margin-bottom: 38px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    section h2 {
+      border-bottom: 3px solid #81c784;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      font-size: 28px;
+    }
+
+    section p { text-align: justify; }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: linear-gradient(to bottom right, #ffffff, #e8f5e9);
+      padding: 22px;
+      border-radius: 14px;
+      border-left: 6px solid #2e7d32;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    .circular-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .circular-card {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #e8f5e9, #a5d6a7);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      border: 6px solid #2e7d32;
+    }
+
+    /* ===== FOOTER (SAME) ===== */
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: linear-gradient(to right, #2e7d32, #66bb6a);
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER (UNCHANGED) ===== -->
+<header>
+  <div class="header-container">
+    <div class="logo">
+      <img src="pm logo.png" alt="PM SHRI Logo">
+      <div class="udise">UDISE : 27150107301</div>
+    </div>
+
+    <div class="header-text">
+      <h1>पीएम श्री जिल्हा परिषद हायस्कूल, विष्णुपूरी नांदेड</h1>
+    </div>
+
+    <div class="email">
+      E-mail ID<br>
+      <strong>zphsvishnupuri@gmail.com</strong>
+    </div>
+  </div>
+</header>
+
+
+<div class="main-wrapper">
+<main>
+
+  <div class="tree-title">
+    <h1>🌿 बदाम झाड</h1>
+    <p>
+      English Name : Almond Tree<br>
+      <i>Scientific Name : Prunus dulcis</i>
+    </p>
+
+    <div class="tree-image">
+      <img src="badam.jpeg" alt="{{झाडाचे नाव}}">
+    </div>
+  </div>
+
+  <section>
+  <h2>संक्षिप्त परिचय</h2>
+  <p>
+    बदाम झाड, ज्याला इंग्रजीमध्ये Almond Tree असे म्हणतात, हे Prunus कुटुंबातील एक बहुवर्षायू फळझाड आहे. याचे शास्त्रीय नाव Prunus dulcis आहे. हे झाड उष्णकटिबंधीय आणि उपउष्णकटिबंधीय हवामानात चांगले वाढते आणि मुख्यत्वे फळासाठी लागवड केले जाते. बदाम झाडाची उंची साधारण ३ ते ६ मीटरपर्यंत असते, आणि त्याचा ढोका घनदाट आणि पसरलेला असतो. झाडाची साल गडद तपकिरी रंगाची आणि काही प्रमाणात खडबडीत असते. पाने हिरवी, लांबट व मऊ असतात. फुलांचा रंग पांढरा किंवा हलका गुलाबी असतो, जे वसंत ऋतूत उमलतात. फुले सुगंधी असून मधमाशा आणि इतर परागीभवन करणाऱ्या कीटकांना आकर्षित करतात. फुलांनंतर फळे तयार होतात, जी सुरुवातीला हिरवी आणि नंतर पिवळी/तपकिरी रंगात रूपांतरित होतात. फळाच्या आत दाणेदार बी असते, जी खाण्यास योग्य असते. बदाम झाडाला पूर्ण सूर्यप्रकाशाची गरज असते आणि मोकळ्या, सुपीक, चांगली निचरा असलेल्या मातीत उत्तम वाढ होते. झाड कमी पाण्यात तग धरू शकते, परंतु ओलसर मातीमध्ये चांगले वाढते. ही झाडे प्रामुख्याने भारत, पाकिस्तान, इराण, मिडिल ईस्ट, अमेरिका आणि युरोपातील काही भागांत आढळतात. वसंतात फुले उमलल्यावर झाडे अत्यंत सुंदर दिसतात आणि बागकामासाठी उपयुक्त ठरतात. झाडाची वाढ जलद असून, योग्य देखभालीने अनेक वर्षे फलप्रद झाड राहते. झाडाचे फळ पौष्टिकतेने समृद्ध असून, प्रथिने, जीवनसत्वे, खनिजे आणि निरोगी चरबीचा चांगला स्रोत आहे. फळाचा वापर अन्न, मिठाई, तेल, ड्राय फ्रूट्स आणि औषधीय उत्पादनांसाठी केला जातो. झाडाच्या फुलांमुळे मधमाशा आणि इतर परागीभवन करणाऱ्या जीवांना अन्न मिळते, ज्यामुळे परिसरातील जैवविविधता टिकते. झाडाचे फुल आणि पाने सौंदर्य वाढवतात आणि बागा हिरवागार बनवतात. झाड पारंपरिक औषधी उपायांमध्येही उपयोगी आहे; फुल, पाने, साल आणि फळ औषधीय गुणधर्मांसाठी वापरले जातात. झाड वातावरणात कार्बन डायऑक्साईड कमी करते आणि ऑक्सिजन वाढवते, ज्यामुळे पर्यावरण टिकवण्यास मदत होते. झाडाचे फुल, फळ आणि पाने बागा आणि शहरी परिसरात सौंदर्य वाढवतात. झाडाची छाया उन्हाळ्यात गारवा देते आणि मोकळ्या जागेत आरामदायक वातावरण निर्माण करते. झाडाचा उपयोग पर्यावरणीय, औषधीय, आर्थिक आणि सामाजिक दृष्ट्या महत्त्वाचा आहे. झाड बागकाम, शाळा/कॉलेज परिसर, रस्त्यांच्या कड्या, सार्वजनिक उद्यान आणि घरांच्या बागेसाठी उपयुक्त आहे. झाड फळसंपन्न असून आर्थिक दृष्ट्या शेतकऱ्यांसाठी उपयुक्त ठरते. झाडाचे फळ प्रथिने, जीवनसत्वे आणि खनिजे पुरवते, ज्यामुळे आरोग्य सुधारते. झाड सौंदर्य, उपयोगिता, औषधीय गुणधर्म आणि पर्यावरणीय फायदे यामुळे पूर्णपणे महत्त्वपूर्ण आहे. झाड लहान, मध्यम आणि मोठ्या बागा साठीही उपयुक्त आहे. झाडाची फुले, पाने, फळे आणि साल अनेक उपयोगी आहेत. झाड पारंपरिक आणि आधुनिक बागकाम, अन्नउद्योग, औषधीय क्षेत्र आणि सौंदर्य वाढवण्यासाठी उपयुक्त आहे. झाडाचा वापर जैवविविधता टिकवण्यासाठी, हरित वातावरण निर्माण करण्यासाठी आणि आर्थिक दृष्ट्या लाभ घेण्यासाठी केला जातो. एकंदरीत, बदाम झाड सौंदर्य, पोषण, आर्थिक आणि पर्यावरणीय महत्त्वाने युक्त आहे.
+  </p>
+</section>
+
+<section>
+  <h2>वनस्पतीशास्त्रीय माहिती</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>🌿 कुल</h3>
+      <p>Rosaceae</p>
+    </div>
+    <div class="card">
+      <h3>🌱 रचना</h3>
+      <p>उंच, बहुवर्षायू झाड, 3–6 मीटर, घनदाट ढोका, लांबट हिरवी पाने</p>
+    </div>
+    <div class="card">
+      <h3>🌼 फुले</h3>
+      <p>पांढरी किंवा हलकी गुलाबी, सुगंधी, वसंतात उमलणारी, मधमाशा आकर्षित करतात</p>
+    </div>
+    <div class="card">
+      <h3>🌍 अधिवास</h3>
+      <p>उष्णकटिबंधीय व उपउष्णकटिबंधीय भाग, भारत, पाकिस्तान, अमेरिका, मिडल ईस्ट, बागा, शहरी परिसर</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>सामाजिक व सांस्कृतिक महत्त्व</h2>
+  <p>
+    बदाम झाड बागकाम, सार्वजनिक उद्यान, घरांच्या बागा, शाळा/कॉलेज परिसर आणि रस्त्यांच्या कड्यांसाठी उपयुक्त आहे. 
+    झाडाचे फुल, पाने आणि फळे सौंदर्य वाढवतात. फळ पौष्टिक असल्याने आहारात महत्त्वाचे आहेत. 
+    आर्थिक दृष्ट्या शेतकऱ्यांसाठी फायदेशीर आहेत. धार्मिक व पारंपरिक समारंभात फुलांचा वापर केला जातो. 
+    हे झाड पर्यावरण, सौंदर्य आणि सामाजिक दृष्टीने महत्त्वपूर्ण आहे.
+  </p>
+</section>
+
+<section>
+  <h2>काळजी व धोके</h2>
+  <div class="circular-container">
+    <div class="circular-card">
+      <p>झाडाला योग्य सूर्यप्रकाश द्या, पण खूप उष्णतेत तापासारखे वातावरण टाळा.</p>
+    </div>
+    <div class="circular-card">
+      <p>ओलसर माती आवश्यक आहे, परंतु पाणी साचू देऊ नका. फळं व पाने हाताळताना संवेदनशीलता लक्षात ठेवा.</p>
+    </div>
+  </div>
+</section>
+
+
+</main>
+</div>
+
+<!-- ===== FOOTER (UNCHANGED) ===== -->
+<footer>
+  © 2025–26 | झाडांची माहिती | PM SHRI ZP High School, Vishnupuri, Nanded
+</footer>
+
+</body>
+</html>
